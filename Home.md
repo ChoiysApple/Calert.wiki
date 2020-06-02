@@ -8,9 +8,15 @@ Search for warning lights by color and shape or by keyword at the 'Shape' sectio
 
 There are app settings at the 'Settings' section
 
+# Browse section
+This is where you can see all 46 of warning light information.
 
-# Browse Screen
+# Shape section
+This is where you can find warning lights you want to find by their color and shape.
 
-# Shape Screen
+Select the color and shape of the warning light you want to find and touch the search button.
 
-# Settings Screen
+Then result screen will be shown.
+
+# Settings section
+This is where you can make settings of app.
